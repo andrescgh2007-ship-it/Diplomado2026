@@ -1,0 +1,44 @@
+.cabecera{
+    background-color: greenyellow;
+    padding: 50px;
+    font-family: Arial;
+    text-align: center;
+    font-size: larger;
+
+}
+
+.imagen{
+    background-color: palevioletred;
+    font-family: Arial;
+    padding: 230px;
+    text-align: center;
+    height: 500px;
+    font-size: larger;
+}
+
+.noticia{
+    background-color:blue;
+    color: black;
+    font-family: arial;
+    text-align: justify;
+}
+
+.test{
+    background-color: gray;
+    color: black;
+    font-family: arial;
+    font-size: larger;
+    .row{ 
+    margin-top: 20px;
+    height: 150px;
+}
+.col{
+    background: brown;
+    color: black;
+    text-align: center;
+}
+}
+
+.coso{
+    background-color: blue;
+}

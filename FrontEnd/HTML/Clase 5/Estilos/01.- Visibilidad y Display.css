@@ -1,0 +1,38 @@
+.celeste{background-color: #66faff;
+width: 150px;
+height: 150px;
+/* emmet:bgc##66faff+w150+h150 */
+}
+
+.gris{/**/
+background-color: rgb(128, 128, 128);
+width: 150px;
+height: 150px;}
+
+.morado{background-color: #c000ff;
+width: 150px;
+height: 150px;
+/* emmet:bgc##c000ff+w150+h150 */
+}
+
+.no-visualizar{
+    /* emmet d:n */
+    display: none;
+    /* Los elementos se ocultan y no se muestra el espacio reservado */
+}
+
+.visualizar-en-linea{
+    /* emmet d:i */
+    display: inline;
+    /* los elementos se muestran en la misma linea(respetando el flujo) y no se aceptan las propiedades width, height ni margenes verticales */
+}
+
+.visualizar-en-bloque{display: block;
+/* emmet d:b */
+/* Los elementos se muestran en lineas independientes y se aceptan las propiedades width, height y margenes verticales*/
+}
+
+.visualizar-en-linea-bloque{display: inline-block;
+/* emmet d:ib */
+/* los elementos se muestran en la misma linea(respetando el flujo) y se aceptan las propiedades width, height y margenes verticales */
+}

@@ -1,0 +1,33 @@
+.fondo-imagen{
+    background-image: url("../../Clase 3/Imagen/Ingeniera-Digital.jpeg");
+    height: 768px;/*Indicamos la altura*/
+    width: 100%;/*Indicamos anchura*/
+    background-position: center;/*Asignamos la posicion horizontal de fondo*/
+    background-repeat: no-repeat;/*Permitimos o no permitimos que se repita la imagen de fondo*/
+    background-size: contain;/*Cover:*/
+    opacity: 1;
+}
+
+#p2{
+    color: #abff0f;
+}
+
+p{
+    text-indent: 30%;
+    text-align: justify;
+    text-decoration: none;
+    letter-spacing: 0px;
+    word-spacing: 20px;
+    text-transform: capitalize;
+    line-height: 30px;
+    vertical-align: middle;
+
+}
+
+.fuente-arial{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    font-variant: small-caps;
+    font-weight: normal;
+    font-size: large;
+}

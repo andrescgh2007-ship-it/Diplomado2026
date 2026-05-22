@@ -1,0 +1,17 @@
+.caja{
+    background-color: #15ab86;
+    color: #fff;
+    font-family: arial;
+    padding: 20px;
+    text-align: justify;
+    border: solid 5px #000;
+}
+
+.row{
+    background: blueviolet;
+}
+
+.columna-interna{background: black;
+color: white;
+border: 3px solid grey;
+padding: 10px;}

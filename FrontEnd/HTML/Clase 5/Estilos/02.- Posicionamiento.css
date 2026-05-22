@@ -1,0 +1,38 @@
+.celeste{
+    position: relative;
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+/*emmet pos:r+bgc:#66faff+w150+h150+d:ib */
+}
+
+.gris{
+    background-color: gray;
+    width: 150px;
+    height: 150px;
+    display: inline-block;}
+
+.morado{
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+/* z2 */
+    z-index: 2;
+/* z- index:  Controla el orden de apilamiento de los elementos en el eje z (la profundidad), es decir, que elementos aparecene "encima" o "delante" de otros  */
+}
+
+.contenedor{
+    height: 2000px;}
+
+.posicionamiento{
+    position: fixed;
+    top: 50px;
+    /* Esta propiedad defien como posicionar al elemento seleccionado en el documento
+    Valores:
+    static: El elemento tiene una posicion estatica de acuerdo con el flujo normal de la pagina, casi nunca se usa.
+    relative: El elemento esta posicionando relativamente a su posicion original y su posicionamiento no afecta la posicion de los demas elementos.
+    absolute: ele elemento es sacado del flujo normal de la pagina y el CSS no crea un espacio especial para acomodarlo. Mas bien flota por el documento, en el espacio de la ventana de navegacion.
+    fixed: Otorga posicionamietn fijo al elemento y su posicionamiento afecta la posicion ed los demas elementos, su posicionamiento se debe configurar en base a la ventan de navegacion */
+}
